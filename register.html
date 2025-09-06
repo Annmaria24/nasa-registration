@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NASA Space Apps - Registration</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: url('space.jpg') no-repeat center center/cover;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .container {
+      display: flex;
+      width: 80%;
+      max-width: 1000px;
+      background: rgba(0, 0, 30, 0.85); /* deeper cosmic feel */
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 0 25px rgba(0, 0, 0, 0.8);
+    }
+
+    /* Left Instructions */
+    .instructions {
+      flex: 1;
+      padding: 40px;
+      color: #fff;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      background: linear-gradient(180deg, rgba(10,10,50,0.9), rgba(30,30,80,0.8));
+    }
+
+    .instructions h2 {
+      margin-bottom: 20px;
+      font-size: 26px;
+      color: #ffcc00;
+      text-align: center;
+      text-shadow: 0 0 8px #000;
+    }
+
+    .instructions ol {
+      margin-left: 20px;
+      font-size: 17px;
+      line-height: 1.9;
+    }
+
+    /* Right Form */
+    .form-section {
+      flex: 1;
+      background: #111827; /* darker card look */
+      padding: 40px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      color: #fff;
+    }
+
+    .form-section h2 {
+      text-align: center;
+      margin-bottom: 20px;
+      color: #60a5fa; /* space blue */
+      text-shadow: 0 0 6px #000;
+    }
+
+    .form-section input, 
+    .form-section button {
+      width: 100%;
+      padding: 12px;
+      margin: 10px 0;
+      border: none;
+      border-radius: 6px;
+      font-size: 15px;
+    }
+
+    .form-section input {
+      background: #1f2937;
+      color: #fff;
+      border: 1px solid #374151;
+    }
+
+    .form-section input::placeholder {
+      color: #9ca3af;
+    }
+
+    .form-section button {
+      background: linear-gradient(90deg, #3b82f6, #9333ea);
+      color: #fff;
+      font-size: 16px;
+      cursor: pointer;
+      font-weight: bold;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .form-section button:hover {
+      transform: scale(1.05);
+      box-shadow: 0 0 12px rgba(59,130,246,0.6);
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <!-- Left Instructions -->
+    <div class="instructions">
+      <h2>Steps to Register</h2>
+      <ol>
+        <li>First register on AJCE local page</li>
+        <li>Join the WhatsApp group</li>
+        <li>Register globally</li>
+        <li>Create a team</li>
+        <li>Select a challenge and submit</li>
+      </ol>
+    </div>
+
+    <!-- Right Form -->
+    <div class="form-section">
+      <h2>Registration Form</h2>
+      <form>
+        <input type="text" placeholder="Full Name" required>
+        <input type="email" placeholder="Email" required>
+        <input type="text" placeholder="College/Organization" required>
+        <input type="tel" placeholder="Phone Number" required>
+        <button type="submit">Register</button>
+      </form>
+    </div>
+  </div>
+  <div style="position: fixed; bottom: 10px; left: 50%; transform: translateX(-50%); color: #fff; font-size: 14px; background: rgba(0,0,0,0.5); padding: 5px 10px; border-radius: 5px;">
+    &copy; 2025 NASA SpaceApps AJCE
+  </div>
+</body>
+</html>
